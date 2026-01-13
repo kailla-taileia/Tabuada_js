@@ -1,7 +1,9 @@
 @charset "UTF-8";
 
 body{
-    height: 97vh;
+    height: 100vh;
+    width: 100vw;
+    background-color: rgb(18, 6, 30);
     background-image:url(fuji.jpg) ;
     background-position: center center;
     background-size: cover;
@@ -22,7 +24,7 @@ section{
     backdrop-filter: blur(8px);
     box-shadow: rgba(255, 255, 255, 0.203) 0px 5px 15px;
     
-    width: 400px;
+    width: 50%;
     padding: 30px;
     border-radius: 20px;
 
